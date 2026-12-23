@@ -1,16 +1,23 @@
-## Hi there 👋
+# Yo, I'm Salem797
 
-<!--
-**Salem797/Salem797** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer · conversational Spanish
 
-Here are some ideas to get you started:
+> Hi, I'm a product engineer. Writes TypeScript & Next.js. 🌙
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a software engineer. Weekend hacker. Based in Fukuoka.
+
+**What do you do outside of code?**
+Into surfing and plants. Trying to keep the plants alive.
+
+**Any fun fact?**
+My side projects have side projects.
+
+**What do you work with?**
+Julia, C & Linux, Ruby, Swift & iOS, C++ & Python.
+
+**What are you interested in?**
+Mostly debugging, APIs and databases.
+
+**Which languages do you speak?**
+Learning Polish & Bulgarian.
